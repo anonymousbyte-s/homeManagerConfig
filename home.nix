@@ -65,6 +65,11 @@ in
   # used for PlatformIO
   programs.vscode.enable = true;
 
+  # makes the clipboard content persistent
+  services.wl-clip-persist = {
+    enable = true;
+    clipboardType = "regular";
+  };
   # The home.packages option allows you to install Nix packages into your
   # environment.
   home.packages = [
