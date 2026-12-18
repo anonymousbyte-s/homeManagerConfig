@@ -83,6 +83,7 @@ in
     pkgs.kdePackages.okular # PDF annotator
 
     pkgs.shotcut # video editor
+    pkgs.kdePackages.kdenlive # video editor
 
     # nerdy stuff
     pkgs.prusa-slicer # Gcode generator
@@ -96,6 +97,11 @@ in
     pkgs.tio # serial TTY monitor
 
     pkgs.usbimager # .img/.iso flasher
+
+    # CFD
+    pkgs.paraview
+    pkgs.openfoam
+    pkgs.freecad
 
     # games
     pkgs.prismlauncher # minecraft launcher
