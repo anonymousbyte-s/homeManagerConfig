@@ -105,8 +105,7 @@ in
         "${modifier}+Escape" = "exec swaylock";
         # ADD A REALOD WAYBAR COMMAND
 
-        "${modifier}+Shift+e" =
-          "exec swaynag -t warning -m 'You pressed the exit shortcut. Do you really want to exit sway? This will end your Wayland session.' -B 'Yes, exit sway' 'swaymsg exit'";
+        "${modifier}+Shift+e" = "exec swaynag -t warning -m 'You pressed the exit shortcut. Do you really want to exit sway? This will end your Wayland session.' -B 'Yes, exit sway' 'swaymsg exit'";
 
         "XF86Launch3" = "exec switchRefreshRate";
 
@@ -132,7 +131,7 @@ in
         "--locked XF86KbdBrightnessUp" = "exec brightnessctl -d '*kbd_backlight' set 5%+";
 
         # Special key to take a screenshot with grim
-        "Print" = "exec grim";
+        "Print" = "exec sh -c 'mkdir -p ~/Pictures/Screenshots/ && grim ~/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png && notify-send 'Screenshot taken''";
 
         # Toggle the current focus between tiling and floating mode
         "${modifier}+Shift+space" = "floating toggle";
