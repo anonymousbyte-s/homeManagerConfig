@@ -98,6 +98,8 @@ in
 
     pkgs.usbimager # .img/.iso flasher
 
+    pkgs.rpi-imager # RPI OS flasher
+
     # CFD
     pkgs.paraview
     pkgs.openfoam
